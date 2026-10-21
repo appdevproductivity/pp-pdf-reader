@@ -1,0 +1,86 @@
+{
+  "duration": 99.53333333333333,
+  "steps": [
+    {
+      "step": "intro",
+      "announcement_start": 0,
+      "pause": 5.8,
+      "source_start": 45.0,
+      "source_end": 45.0,
+      "action_start": 5.8
+    },
+    {
+      "step": "write",
+      "announcement_start": 5.8,
+      "pause": 5.8,
+      "source_start": 0.4,
+      "source_end": 5.2,
+      "action_start": 11.6
+    },
+    {
+      "step": "highlight",
+      "announcement_start": 16.4,
+      "pause": 5.800000000000001,
+      "source_start": 7.1,
+      "source_end": 10.2,
+      "action_start": 22.2
+    },
+    {
+      "step": "lasso",
+      "announcement_start": 25.3,
+      "pause": 6.9,
+      "source_start": 18.6,
+      "source_end": 23.2,
+      "action_start": 32.2
+    },
+    {
+      "step": "erase",
+      "announcement_start": 36.800000000000004,
+      "pause": 6.7,
+      "source_start": 24.0,
+      "source_end": 25.65,
+      "action_start": 43.50000000000001
+    },
+    {
+      "step": "note",
+      "announcement_start": 45.13333333333334,
+      "pause": 6.4,
+      "source_start": 28.0,
+      "source_end": 33.4,
+      "action_start": 51.53333333333334
+    },
+    {
+      "step": "save-note",
+      "announcement_start": 56.93333333333334,
+      "pause": 5.8,
+      "source_start": 34.7,
+      "source_end": 39.3,
+      "action_start": 62.733333333333334
+    },
+    {
+      "step": "indicator",
+      "announcement_start": 67.33333333333333,
+      "pause": 6.9,
+      "source_start": 40.2,
+      "source_end": 43.4,
+      "action_start": 74.23333333333333
+    },
+    {
+      "step": "shapes",
+      "announcement_start": 77.43333333333334,
+      "pause": 6.6,
+      "source_start": 48.7,
+      "source_end": 58.4,
+      "action_start": 84.03333333333333
+    },
+    {
+      "step": "ending",
+      "announcement_start": 93.73333333333333,
+      "pause": 5.8,
+      "source_start": 58.6,
+      "source_end": 58.6,
+      "action_start": 99.53333333333333
+    }
+  ],
+  "method": "Freeze, centered explanation, fade out, resume with gesture cues. No legends during actions."
+}

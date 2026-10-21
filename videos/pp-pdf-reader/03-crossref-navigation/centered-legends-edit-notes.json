@@ -1,0 +1,54 @@
+{
+  "duration": 40.20000000000001,
+  "steps": [
+    {
+      "step": "intro",
+      "announcement_start": 0,
+      "pause": 3.8,
+      "source_start": 2.8,
+      "source_end": 2.8,
+      "action_start": 3.8
+    },
+    {
+      "step": "citation",
+      "announcement_start": 3.8,
+      "pause": 5.1,
+      "source_start": 0.8,
+      "source_end": 5.3,
+      "action_start": 8.899999999999999
+    },
+    {
+      "step": "figure",
+      "announcement_start": 13.399999999999999,
+      "pause": 5.1,
+      "source_start": 12.8,
+      "source_end": 17.6,
+      "action_start": 18.5
+    },
+    {
+      "step": "full",
+      "announcement_start": 23.3,
+      "pause": 4.2,
+      "source_start": 23.0,
+      "source_end": 25.1,
+      "action_start": 27.5
+    },
+    {
+      "step": "back",
+      "announcement_start": 29.6,
+      "pause": 4.2,
+      "source_start": 25.1,
+      "source_end": 27.3,
+      "action_start": 33.800000000000004
+    },
+    {
+      "step": "ending",
+      "announcement_start": 36.00000000000001,
+      "pause": 4.2,
+      "source_start": 15.0,
+      "source_end": 15.0,
+      "action_start": 40.20000000000001
+    }
+  ],
+  "method": "Freeze, centered explanation, fade out, resume with gesture cues. No legends during actions."
+}

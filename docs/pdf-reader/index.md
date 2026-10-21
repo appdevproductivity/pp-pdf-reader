@@ -109,11 +109,35 @@ hide:
         <p class="pp-video-footnote"><em>* Recorded on iPad with a sample PDF. Touch cues added for clarity.</em></p>
       </div>
     </article>
+    <article class="pp-highlight-row">
+      <button class="pp-highlight-video" type="button" aria-label="Watch: Follow cross-references in split view" aria-describedby="reader-crossref-description" aria-haspopup="dialog" data-video="/pdf-reader/assets/videos/crossref-navigation-ipad.mp4" data-captions="/pdf-reader/assets/videos/crossref-navigation-ipad.vtt" data-title="Follow cross-references in split view">
+        <img src="/pdf-reader/assets/videos/crossref-navigation-ipad.jpg" alt="" width="1080" height="1800" loading="lazy">
+        <span class="pp-highlight-video__play" aria-hidden="true">▶</span>
+        <span class="pp-highlight-video__duration">0:40</span>
+      </button>
+      <div class="pp-highlight-row__copy">
+        <h4>Follow cross-references in split view</h4>
+        <p id="reader-crossref-description">Tap a citation or figure cross-reference once to preview its destination in split view, where the target blinks. Double-tap to open the full page, then swipe right with two fingers to return to your reading.</p>
+        <p class="pp-video-footnote"><em>* Recorded on iPad with a sample PDF. Touch cues added for clarity.</em></p>
+      </div>
+    </article>
     <article class="pp-highlight-row"><div class="pp-reader-video-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4Z"/></svg></div><div class="pp-highlight-row__copy"><h4>Switch PDFs and adjust the reading view</h4><p>Move between reference documents, crop blank margins, and choose a view mode for dense pages.</p><p class="pp-reader-video-status">Video coming soon</p></div></article>
   </section>
   <section class="pp-highlight-theme">
     <div class="pp-highlight-theme__heading"><h3>Annotation &amp; sync</h3><p>Mark up what matters and keep your documents close.</p></div>
-    <article class="pp-highlight-row"><div class="pp-reader-video-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4Z"/></svg></div><div class="pp-highlight-row__copy"><h4>Write, highlight, and erase</h4><p>Start writing directly on the PDF, long-press to highlight or select text, and scratch out ink to erase.</p><p class="pp-reader-video-status">Video coming soon</p></div></article>
+    <article class="pp-highlight-row">
+      <button class="pp-highlight-video" type="button" aria-label="Watch: Write, highlight, and erase" aria-describedby="reader-annotation-description" aria-haspopup="dialog" data-video="/pdf-reader/assets/videos/annotate-ready-tools-ipad.mp4" data-captions="/pdf-reader/assets/videos/annotate-ready-tools-ipad.vtt" data-title="Write, highlight, and erase">
+        <img src="/pdf-reader/assets/videos/annotate-ready-tools-ipad.jpg" alt="" width="1080" height="1800" loading="lazy">
+        <span class="pp-highlight-video__play" aria-hidden="true">▶</span>
+        <span class="pp-highlight-video__duration">1:40</span>
+      </button>
+      <div class="pp-highlight-row__copy">
+        <h4>Write, highlight, and erase</h4>
+        <p id="reader-annotation-description">Pen, lasso, and eraser are always ready. Write and highlight, select and move annotations with Auto-lasso, or scratch out ink to erase. Switch between pen, lasso, and eraser without opening menus or pressing pen buttons, keeping your focus on the content.</p>
+        <p>Where supported, pen buttons and gestures can also be configured to activate the lasso or eraser.</p>
+        <p class="pp-video-footnote"><em>* Recorded on iPad with a sample PDF. Touch cues added for clarity.</em></p>
+      </div>
+    </article>
     <article class="pp-highlight-row"><div class="pp-reader-video-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4Z"/></svg></div><div class="pp-highlight-row__copy"><h4>Import PDFs and sync to your cloud</h4><p>Choose cloud-first, local synced, or local-only storage, and keep track of document sync status.</p><p class="pp-reader-video-status">Video coming soon</p></div></article>
   </section>
 </section>
