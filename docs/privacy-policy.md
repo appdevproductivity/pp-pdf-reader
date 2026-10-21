@@ -11,7 +11,7 @@
 
 <section class="pp-legal-page">
 
-  <p class="pp-legal-updated">Last updated: October 20, 2026</p>
+  <p class="pp-legal-updated">Last updated: October 21, 2026</p>
 
   <p>
     This Privacy Policy applies to both P&amp;P PDF Reader and P&amp;P Notebook (the “apps”), and explains how we handle information when you use either app or visit our websites.
@@ -25,6 +25,22 @@
   <h2>App Data</h2>
   <p>
     Documents, notebooks, notes, and annotations are stored on your device or in storage locations you choose. No PDF files, notebook contents, notes, or annotations are stored on our app servers. If you use a cloud storage provider, such as a cloud service or file provider available through your device, that provider processes your files according to its own terms and privacy policy.
+  </p>
+
+  <h2>Connected Accounts: Dropbox</h2>
+  <p>
+    P&amp;P Notebook can sync your notebooks and agenda through your own Dropbox account. When you connect Dropbox, sign-in happens on Dropbox's own page; the app keeps only the access token Dropbox issues, in your device's secure storage, and reads and writes only the sync folder you choose. We never receive your Dropbox credentials or files.
+  </p>
+
+  <h2>Connected Accounts: Google Calendar</h2>
+  <p>
+    P&amp;P Notebook can link a Google account so that your Google Calendar events appear in the app's agenda views and, if you turn on two-way sync, the agenda items you create in the app are written to your Google Calendar. When you connect Google, sign-in happens on Google's own page. The app requests permission to read and write your calendars (the Google Calendar scope) and to read your email address, which is shown so you know which account is connected.
+  </p>
+  <p>
+    The app uses this access only to display your calendar events inside the app and to create, update, or delete calendar events for your agenda items. Calendar data is stored on your device and, if you use Dropbox sync, in your own Dropbox folder. It is never transmitted to us or to any third party, is not used for advertising, is not sold, and is not read by any person except with your explicit consent for support. The Google sign-in tokens are kept in your device's secure storage; you can disconnect at any time with "Sign Out" in the app's settings or by removing the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  </p>
+  <p>
+    P&amp;P Notebook's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes">Google API Services User Data Policy</a>, including the Limited Use requirements.
   </p>
 
   <h2>Contact Information</h2>
