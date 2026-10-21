@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="A modern PDF reader and annotator for iPad">
+        <meta name="description" content="Apps for focused reading, annotation, handwritten notes, and planning across your devices.">
       
       
       
@@ -22,12 +22,12 @@
         
       
       
-      <link rel="icon" href="../assets/favicon.png">
+      <link rel="icon" href="../pdf-reader/assets/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
     
     
       
-        <title>Privacy Policy - P&P PDF Reader</title>
+        <title>Privacy Policy - P&P Apps</title>
       
     
     
@@ -53,18 +53,19 @@
       
     
     
-      <link rel="stylesheet" href="../stylesheets/extra.css">
-    
-      <link rel="stylesheet" href="../stylesheets/principles.css">
-    
-      <link rel="stylesheet" href="../stylesheets/contact.css">
-    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
+  
+  
+    <link rel="stylesheet" href="../stylesheets/pdf-reader.css">
+    <link rel="stylesheet" href="../stylesheets/principles.css">
+    <link rel="stylesheet" href="../stylesheets/contact.css">
+  
+
   </head>
   
   
@@ -95,20 +96,23 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="P&amp;P PDF Reader" class="md-header__button md-logo" aria-label="P&P PDF Reader" data-md-component="logo">
-      
-  <img src="../assets/logo.png" alt="logo">
-
-    </a>
+    <div class="pp-header-apps" aria-label="P&amp;P apps">
+      <a href="../pdf-reader/" title="P&amp;P PDF Reader" aria-label="P&amp;P PDF Reader home">
+        <img src="../assets/pdf-reader-icon.png" alt="" width="32" height="32">
+      </a>
+      <a href="../notebook/" title="P&amp;P Notebook" aria-label="P&amp;P Notebook home">
+        <img src="../assets/notebook-icon.png" alt="" width="32" height="32">
+      </a>
+    </div>
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
-    <div class="md-header__title" data-md-component="header-title">
+    <a href=".." class="md-header__title" data-md-component="header-title" aria-label="P&amp;P Apps home">
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            P&P PDF Reader
+            P&P Apps
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -119,7 +123,7 @@
           </span>
         </div>
       </div>
-    </div>
+    </a>
     
       
         <form class="md-header__option" data-md-component="palette">
@@ -208,12 +212,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="P&amp;P PDF Reader" class="md-nav__button md-logo" aria-label="P&P PDF Reader" data-md-component="logo">
+    <a href=".." title="P&amp;P Apps" class="md-nav__button md-logo" aria-label="P&P Apps" data-md-component="logo">
       
-  <img src="../assets/logo.png" alt="logo">
+  <img src="../assets/pdf-reader-icon.png" alt="logo">
 
     </a>
-    P&P PDF Reader
+    P&P Apps
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -251,89 +255,28 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../learn-how-to-use/" class="md-nav__link">
+    
+    
+      
         
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Learn How to Use
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../demo-pdfs/" class="md-nav__link">
+          
         
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Demo PDFs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
       
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../00-Explore/" class="md-nav__link">
         
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Explore Features
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
       
+        
       
-  
-  
-  
-  
-    
-    
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -356,19 +299,18 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../pdf-reader/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Feature Highlights
+    P&P PDF Reader
   
 
     
@@ -376,19 +318,27 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Feature Highlights
+    P&P PDF Reader
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -397,7 +347,91 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-Home-view/" class="md-nav__link">
+      <a href="../pdf-reader/learn-how-to-use/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guide and videos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/demo-pdfs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Demo PDFs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/00-Explore/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explore Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/02-Home-view/" class="md-nav__link">
         
   
   
@@ -425,7 +459,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../03-Folder-view/" class="md-nav__link">
+      <a href="../pdf-reader/03-Folder-view/" class="md-nav__link">
         
   
   
@@ -453,7 +487,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../01-PDF-view/" class="md-nav__link">
+      <a href="../pdf-reader/01-PDF-view/" class="md-nav__link">
         
   
   
@@ -481,7 +515,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ergonomics/" class="md-nav__link">
+      <a href="../pdf-reader/ergonomics/" class="md-nav__link">
         
   
   
@@ -502,9 +536,280 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/pencil-gestures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pencil gestures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/touch-gestures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Touch gestures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/touch-regions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Edge regions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/quick-pdf-switching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick PDF switching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pdf-reader/view-mode-and-crop-to-text/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    View mode and crop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../notebook/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P&P Notebook
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    P&P Notebook
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebook/guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../eink-devices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tested e-ink devices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -616,44 +921,47 @@
 
 
 <section class="pp-page-header">
-  <img src="../app-icon/Icon-120.png" alt="Paper & Pencil PDF Reader app icon">
+  <div class="pp-policy-icons" aria-label="P&amp;P PDF Reader and P&amp;P Notebook">
+    <img src="/pdf-reader/app-icon/Icon-120.png" alt="P&amp;P PDF Reader app icon">
+    <img src="/assets/notebook-icon.png" alt="P&amp;P Notebook app icon">
+  </div>
   <div>
-    <p class="pp-kicker">Privacy Policy</p>
-    <h1>Your documents, annotations, and reading activity stay under your control.</h1>
+    <p class="pp-kicker">P&amp;P Apps · Privacy Policy</p>
+    <h1>Your documents, notes, and annotations stay under your control.</h1>
   </div>
 </section>
 
 <section class="pp-legal-page">
 
-  <p class="pp-legal-updated">Last updated: May 30, 2026</p>
+  <p class="pp-legal-updated">Last updated: October 20, 2026</p>
 
   <p>
-    This Privacy Policy explains how Paper &amp; Pencil PDF Reader handles information when you use the app or visit this website.
+    This Privacy Policy applies to both P&amp;P PDF Reader and P&amp;P Notebook (the “apps”), and explains how we handle information when you use either app or visit our websites.
   </p>
 
   <h2>Information We Do Not Collect</h2>
   <p>
-    Paper &amp; Pencil PDF Reader is designed for private reading and annotation. We do not collect, store, sell, or analyze your PDF files, handwritten notes, highlights, annotations, folders, reading history, or document contents.
+    Both apps are designed for private reading, note-taking, annotation, and planning. We do not collect, store, sell, or analyze your PDF files, handwritten notes, highlights, annotations, folders, reading history, or document contents.
   </p>
 
   <h2>App Data</h2>
   <p>
-    Documents and annotations are stored on your device or in storage locations you choose. If you use a cloud storage provider, such as iCloud Drive or another file provider available through your device, that provider processes your files according to its own terms and privacy policy.
+    Documents, notebooks, notes, and annotations are stored on your device or in storage locations you choose. No PDF files, notebook contents, notes, or annotations are stored on our app servers. If you use a cloud storage provider, such as a cloud service or file provider available through your device, that provider processes your files according to its own terms and privacy policy.
   </p>
 
   <h2>Contact Information</h2>
   <p>
-    If you contact us by email or through the contact form, we receive the information you choose to send, such as your email address, subject, and message. We use that information only to respond to your request, investigate issues, and improve the app.
+    If you contact us by email or through the contact form, we receive the information you choose to send, such as your email address, subject, and message. We use that information only to respond to your request, investigate issues, and improve the apps.
   </p>
 
   <h2>Website</h2>
   <p>
-    This website may be hosted by third-party infrastructure providers that process standard technical information needed to deliver web pages, such as IP address, browser type, requested pages, and timestamps. We do not use this website to collect PDF content or app reading data.
+    Our websites may be hosted by third-party infrastructure providers that process standard technical information needed to deliver web pages, such as IP address, browser type, requested pages, and timestamps. We do not use our websites to collect PDF content, notebook contents, notes, or app reading data.
   </p>
 
   <h2>Children's Privacy</h2>
   <p>
-    Paper &amp; Pencil PDF Reader is not directed to children under 13. We do not knowingly collect personal information from children under 13.
+    The apps are not directed to children under 13. We do not knowingly collect personal information from children under 13.
   </p>
 
   <h2>Legal Requests</h2>
@@ -706,6 +1014,10 @@
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
   
+    <div class="md-copyright__highlight">
+      P&amp;P Apps
+    </div>
+  
   
     Made with
     <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
@@ -727,10 +1039,12 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.indexes", "navigation.top", "toc.integrate", "search.suggest", "navigation.expand", "search.highlight"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.indexes", "navigation.top", "toc.integrate", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../javascripts/highlight-videos.js"></script>
       
     
   </body>

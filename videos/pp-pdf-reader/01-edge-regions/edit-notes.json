@@ -1,0 +1,123 @@
+{
+  "source": "/Users/diogo/Downloads/01-edge-regions.MP4",
+  "duration": 36.625,
+  "timeline": [
+    {
+      "original_start": 1.0,
+      "original_end": 11.15,
+      "speed": 1.0,
+      "edited_start": 0
+    },
+    {
+      "original_start": 28.2,
+      "original_end": 33.3,
+      "speed": 1.0,
+      "edited_start": 10.15
+    },
+    {
+      "original_start": 35.0,
+      "original_end": 42.5,
+      "speed": 0.8,
+      "edited_start": 15.249999999999998
+    },
+    {
+      "original_start": 44.0,
+      "original_end": 46.7,
+      "speed": 1.0,
+      "edited_start": 24.625
+    },
+    {
+      "original_start": 47.5,
+      "original_end": 50.3,
+      "speed": 1.0,
+      "edited_start": 27.325000000000003
+    },
+    {
+      "original_start": 52.0,
+      "original_end": 53.5,
+      "speed": 1.0,
+      "edited_start": 30.125
+    }
+  ],
+  "end_card_start": 31.625,
+  "legends": [
+    [
+      0,
+      2.1,
+      "READ WITHOUT DISTRACTIONS",
+      "Navigate from the page edges",
+      "Tap, double-tap, or long-press an edge region."
+    ],
+    [
+      2.1,
+      4.4,
+      "01 / SET UP YOUR REGIONS",
+      "Open Settings from the edge",
+      "Double-tap the upper-right corner."
+    ],
+    [
+      4.4,
+      10.15,
+      "01 / SET UP YOUR REGIONS",
+      "Reveal the touch regions",
+      "Settings > Edge Regions > Show Edge Regions"
+    ],
+    [
+      10.15,
+      15.25,
+      "02 / KEEP THE PAGE CLEAR",
+      "Hide the guides. Keep the controls.",
+      "The regions still work when they are invisible."
+    ],
+    [
+      15.25,
+      17.6,
+      "03 / TURN PAGES",
+      "Tap the right edge",
+      "Move to the next page."
+    ],
+    [
+      17.6,
+      20.15,
+      "03 / TURN PAGES",
+      "Tap the left edge",
+      "Return to the previous page."
+    ],
+    [
+      20.15,
+      22.1,
+      "04 / JUMP THROUGH THE PDF",
+      "Double-tap the right edge",
+      "Jump straight to the last page."
+    ],
+    [
+      22.1,
+      24.625,
+      "04 / JUMP THROUGH THE PDF",
+      "Double-tap the left edge",
+      "Return to the first page."
+    ],
+    [
+      24.625,
+      27.325,
+      "05 / REACH YOUR DOCUMENTS",
+      "Tap the upper-left corner",
+      "Return to the document folder."
+    ],
+    [
+      27.325,
+      31.625,
+      "06 / FIND YOUR PLACE",
+      "Long-press the upper-left corner",
+      "Open the Table of Contents."
+    ],
+    [
+      31.625,
+      36.625,
+      "MAKE IT YOURS",
+      "All regions are fully configurable",
+      "Choose the actions and region sizes in Settings."
+    ]
+  ],
+  "touch_cues": "Illustrative edge touch locations, synchronized to the recorded actions."
+}

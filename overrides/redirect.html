@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{{ page.title }}</title>
+<link rel="canonical" href="{{ config.site_url.rstrip('/') }}{{ page.meta.redirect }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ page.meta.redirect }}">
+<script>
+const target = new URL({{ page.meta.redirect | tojson }}, window.location.origin);
+if (window.location.hash) target.hash = window.location.hash;
+window.location.replace(target.href);
+</script>
+</head><body><p><a href="{{ page.meta.redirect }}">Continue to {{ page.title }}</a></p></body></html>

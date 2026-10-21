@@ -1,0 +1,94 @@
+{
+  "duration": 69.29999999999998,
+  "steps": [
+    {
+      "step": "intro",
+      "announcement_start": 0,
+      "pause": 3.8,
+      "source_start": 1.0,
+      "source_end": 1.0,
+      "action_start": 3.8
+    },
+    {
+      "step": "settings",
+      "announcement_start": 3.8,
+      "pause": 3.8,
+      "source_start": 3.0,
+      "source_end": 5.4,
+      "action_start": 7.6
+    },
+    {
+      "step": "reveal",
+      "announcement_start": 10.0,
+      "pause": 4.800000000000001,
+      "source_start": 5.4,
+      "source_end": 10.9,
+      "action_start": 14.8
+    },
+    {
+      "step": "hide",
+      "announcement_start": 20.3,
+      "pause": 4.0,
+      "source_start": 28.2,
+      "source_end": 33.3,
+      "action_start": 24.3
+    },
+    {
+      "step": "next",
+      "announcement_start": 29.4,
+      "pause": 3.8,
+      "source_start": 35.0,
+      "source_end": 36.8,
+      "action_start": 33.199999999999996
+    },
+    {
+      "step": "previous",
+      "announcement_start": 34.99999999999999,
+      "pause": 3.8,
+      "source_start": 36.8,
+      "source_end": 38.4,
+      "action_start": 38.79999999999999
+    },
+    {
+      "step": "last",
+      "announcement_start": 40.39999999999999,
+      "pause": 3.8,
+      "source_start": 38.4,
+      "source_end": 40.2,
+      "action_start": 44.19999999999999
+    },
+    {
+      "step": "first",
+      "announcement_start": 45.999999999999986,
+      "pause": 3.8,
+      "source_start": 40.2,
+      "source_end": 42.4,
+      "action_start": 49.79999999999998
+    },
+    {
+      "step": "folder",
+      "announcement_start": 51.999999999999986,
+      "pause": 3.8,
+      "source_start": 44.0,
+      "source_end": 46.5,
+      "action_start": 55.79999999999998
+    },
+    {
+      "step": "contents",
+      "announcement_start": 58.29999999999998,
+      "pause": 3.8,
+      "source_start": 47.5,
+      "source_end": 50.3,
+      "action_start": 62.09999999999998
+    },
+    {
+      "step": "ending",
+      "announcement_start": 64.89999999999998,
+      "pause": 4.4,
+      "source_start": 8.5,
+      "source_end": 8.5,
+      "action_start": 69.29999999999998
+    }
+  ],
+  "method": "Freeze, centered explanation, fade out, resume with gesture cues. No legends during actions."
+}

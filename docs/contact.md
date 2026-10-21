@@ -1,14 +1,25 @@
 <section class="pp-page-header">
-  <img src="../app-icon/Icon-120.png" alt="Paper & Pencil PDF Reader app icon">
+  <div class="pp-policy-icons" aria-label="P&amp;P PDF Reader and P&amp;P Notebook">
+    <img src="/pdf-reader/app-icon/Icon-120.png" alt="P&amp;P PDF Reader app icon">
+    <img src="/assets/notebook-icon.png" alt="P&amp;P Notebook app icon">
+  </div>
   <div>
-    <p class="pp-kicker">Contact Us</p>
+    <p class="pp-kicker">P&amp;P Apps · Contact Us</p>
     <h1>Send feedback, report a bug, or suggest a feature.</h1>
+    <p>Contact support for P&amp;P PDF Reader or P&amp;P Notebook.</p>
   </div>
 </section>
 
 <section class="pp-contact-layout">
 
   <form class="pp-contact-form" id="pp-contact-form">
+
+    <label for="contact-app">Which app?</label>
+    <select id="contact-app" name="app" required>
+      <option value="P&amp;P PDF Reader">P&amp;P PDF Reader</option>
+      <option value="P&amp;P Notebook">P&amp;P Notebook</option>
+      <option value="Both apps">Both apps</option>
+    </select>
 
     <label for="contact-email">Your email</label>
     <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
@@ -25,7 +36,7 @@
     <input id="contact-subjectdetail" name="subjectdetail" required>
 
     <label for="contact-message">Message</label>
-    <p class="pp-contact-help" id="bug-report-help">For bug report, indicate in detail the steps to replicate the bug.</p>
+    <p class="pp-contact-help" id="bug-report-help">For bug reports, include the app version, device model, software version, and steps to reproduce the problem.</p>
     <textarea id="contact-message" name="message" rows="8" required placeholder="Tell us what happened, what you expected, or what you would like to see."></textarea>
 
     <button class="md-button md-button--primary" type="submit">Compose Email</button>
@@ -48,7 +59,7 @@
     var messageField = document.getElementById("contact-message");
     var bugReportHelp = document.getElementById("bug-report-help");
     var defaultMessagePlaceholder = "Tell us what happened, what you expected, or what you would like to see.";
-    var bugReportMessagePlaceholder = "Report the steps to replicate the bug in detail.";
+    var bugReportMessagePlaceholder = "Include your app version, device model, software version, and the steps to reproduce the problem.";
 
     if (!form || !topicField || !subjectDetailField || !messageField || !bugReportHelp) {
       return;
@@ -77,8 +88,12 @@
       var subjectdetail = subjectDetailField.value.trim();
       var email = document.getElementById("contact-email").value.trim();
       var message = messageField.value.trim();
-      var subject = "[" + topic + "] " + subjectdetail;
+      var app = document.getElementById("contact-app").value;
+      var subject = "[" + app + "] [" + topic + "] " + subjectdetail;
       var body = [
+        "App: " + app,
+        "Reply email: " + email,
+        "",
         message
       ].join("\n");
 

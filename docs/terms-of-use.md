@@ -1,22 +1,25 @@
 <section class="pp-page-header">
-  <img src="../app-icon/Icon-120.png" alt="Paper & Pencil PDF Reader app icon">
+  <div class="pp-policy-icons" aria-label="P&amp;P PDF Reader and P&amp;P Notebook">
+    <img src="/pdf-reader/app-icon/Icon-120.png" alt="P&amp;P PDF Reader app icon">
+    <img src="/assets/notebook-icon.png" alt="P&amp;P Notebook app icon">
+  </div>
   <div>
-    <p class="pp-kicker">Terms of Use</p>
-    <h1>Terms for using Paper &amp; Pencil PDF Reader and this website.</h1>
+    <p class="pp-kicker">P&amp;P Apps · Terms of Use</p>
+    <h1>Terms for using P&amp;P PDF Reader, P&amp;P Notebook, and our websites.</h1>
   </div>
 </section>
 
 <section class="pp-legal-page">
 
-  <p class="pp-legal-updated">Last updated: May 30, 2026</p>
+  <p class="pp-legal-updated">Last updated: October 20, 2026</p>
 
   <p>
-    These Terms of Use govern your use of Paper &amp; Pencil PDF Reader and this website. By using the app or website, you agree to these terms.
+    These Terms of Use apply to both P&amp;P PDF Reader and P&amp;P Notebook (the “apps”), and our websites. By using either app or our websites, you agree to these terms.
   </p>
 
-  <h2>Use of the App</h2>
+  <h2>Use of the Apps</h2>
   <p>
-    Paper &amp; Pencil PDF Reader is provided for reading, organizing, and annotating PDF documents. You are responsible for using the app lawfully and for ensuring that you have the rights needed to access, copy, edit, annotate, sync, or share any documents you use with the app.
+    P&amp;P PDF Reader is provided for reading, organizing, and annotating PDF documents. P&amp;P Notebook is provided for handwritten notes, organization, and planning. You are responsible for using the app lawfully and for ensuring that you have the rights needed to access, copy, edit, annotate, sync, or share any documents you use with the app.
   </p>
 
   <h2>Your Content</h2>
@@ -26,7 +29,7 @@
 
   <h2>Storage and Backups</h2>
   <p>
-    You are responsible for maintaining your own backups of important documents and annotations. If you store or sync files through a third-party service, that service is governed by its own terms and privacy policy.
+    You are responsible for maintaining your own backups of important documents, notebooks, notes, and annotations. If you store or sync files through a third-party service, that service is governed by its own terms and privacy policy.
   </p>
 
   <h2>Acceptable Use</h2>
@@ -41,7 +44,7 @@
 
   <h2>App Store Terms</h2>
   <p>
-    If you download the app through the Apple App Store, your download and use of the app may also be subject to Apple's terms and policies, including any rules for purchases, subscriptions, refunds, and device compatibility.
+    If you download the app through an app store, such as the App Store or Google Play, your download and use of the app may also be subject to that store's terms and policies, including any rules for purchases, subscriptions, refunds, and device compatibility.
   </p>
 
   <h2>No Warranty</h2>

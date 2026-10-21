@@ -1,0 +1,479 @@
+{
+  "source": "/Users/diogo/Dropbox/CienciasSociais/studies/computing/appdev/website/videos/pp-pdf-reader/02-links-and-split-view/originals/02-links-and-split-view.MP4",
+  "duration": 50.69999999999998,
+  "timeline": [
+    {
+      "name": "intro",
+      "original_start": 37.8,
+      "original_end": null,
+      "edited_start": 0,
+      "duration": 2,
+      "freeze": true
+    },
+    {
+      "name": "pencil",
+      "original_start": 14.8,
+      "original_end": 17.1,
+      "edited_start": 2,
+      "duration": 2.3000000000000007,
+      "freeze": false
+    },
+    {
+      "name": "icon-hold",
+      "original_start": 17.0,
+      "original_end": null,
+      "edited_start": 4.300000000000001,
+      "duration": 1.1,
+      "freeze": true
+    },
+    {
+      "name": "icon",
+      "original_start": 17.1,
+      "original_end": 18.4,
+      "edited_start": 5.4,
+      "duration": 1.2999999999999972,
+      "freeze": false
+    },
+    {
+      "name": "one-hold",
+      "original_start": 18.4,
+      "original_end": null,
+      "edited_start": 6.6999999999999975,
+      "duration": 1.6,
+      "freeze": true
+    },
+    {
+      "name": "save-one",
+      "original_start": 18.4,
+      "original_end": 20.1,
+      "edited_start": 8.299999999999997,
+      "duration": 1.7000000000000028,
+      "freeze": false
+    },
+    {
+      "name": "second-target",
+      "original_start": 27.2,
+      "original_end": 30.7,
+      "edited_start": 10.0,
+      "duration": 3.5,
+      "freeze": false
+    },
+    {
+      "name": "two-hold",
+      "original_start": 30.7,
+      "original_end": null,
+      "edited_start": 13.5,
+      "duration": 1.6,
+      "freeze": true
+    },
+    {
+      "name": "save-two",
+      "original_start": 30.7,
+      "original_end": 32.0,
+      "edited_start": 15.1,
+      "duration": 1.3000000000000007,
+      "freeze": false
+    },
+    {
+      "name": "gesture-one",
+      "original_start": 35.3,
+      "original_end": null,
+      "edited_start": 16.4,
+      "duration": 2.2,
+      "freeze": true
+    },
+    {
+      "name": "open-one",
+      "original_start": 35.3,
+      "original_end": 37.6,
+      "edited_start": 18.599999999999998,
+      "duration": 2.3000000000000043,
+      "freeze": false
+    },
+    {
+      "name": "resize",
+      "original_start": 37.6,
+      "original_end": 41.5,
+      "edited_start": 20.900000000000002,
+      "duration": 3.8999999999999986,
+      "freeze": false
+    },
+    {
+      "name": "button-hold",
+      "original_start": 41.6,
+      "original_end": null,
+      "edited_start": 24.8,
+      "duration": 1.6,
+      "freeze": true
+    },
+    {
+      "name": "button-two",
+      "original_start": 41.6,
+      "original_end": 43.2,
+      "edited_start": 26.400000000000002,
+      "duration": 1.6000000000000014,
+      "freeze": false
+    },
+    {
+      "name": "close",
+      "original_start": 43.2,
+      "original_end": 44.25,
+      "edited_start": 28.000000000000004,
+      "duration": 1.0499999999999972,
+      "freeze": false
+    },
+    {
+      "name": "gesture-two",
+      "original_start": 44.25,
+      "original_end": null,
+      "edited_start": 29.05,
+      "duration": 2.2,
+      "freeze": true
+    },
+    {
+      "name": "open-two",
+      "original_start": 44.25,
+      "original_end": 46.3,
+      "edited_start": 31.25,
+      "duration": 2.049999999999997,
+      "freeze": false
+    },
+    {
+      "name": "select",
+      "original_start": 50.7,
+      "original_end": 57.3,
+      "edited_start": 33.3,
+      "duration": 6.599999999999994,
+      "freeze": false
+    },
+    {
+      "name": "picker-hold",
+      "original_start": 58.9,
+      "original_end": null,
+      "edited_start": 39.89999999999999,
+      "duration": 1.5,
+      "freeze": true
+    },
+    {
+      "name": "destination",
+      "original_start": 59.0,
+      "original_end": 61.0,
+      "edited_start": 41.39999999999999,
+      "duration": 2.0,
+      "freeze": false
+    },
+    {
+      "name": "follow",
+      "original_start": 61.6,
+      "original_end": 64.1,
+      "edited_start": 43.39999999999999,
+      "duration": 2.499999999999993,
+      "freeze": false
+    },
+    {
+      "name": "back",
+      "original_start": 65.5,
+      "original_end": 67.8,
+      "edited_start": 45.899999999999984,
+      "duration": 2.299999999999997,
+      "freeze": false
+    },
+    {
+      "name": "ending",
+      "original_start": 42.4,
+      "original_end": null,
+      "edited_start": 48.19999999999998,
+      "duration": 2.5,
+      "freeze": true
+    }
+  ],
+  "legends": [
+    [
+      0,
+      2,
+      "LINKS & SPLIT VIEW",
+      "Keep two places in view",
+      "Save targets, link text, and read side by side."
+    ],
+    [
+      2,
+      4.300000000000001,
+      "01 / SAVE TARGET 1",
+      "Long-press with your pen",
+      "Open the context menu at the destination."
+    ],
+    [
+      4.300000000000001,
+      5.4,
+      "01 / SAVE TARGET 1",
+      "Tap the target icon",
+      "Then choose a numbered destination."
+    ],
+    [
+      5.4,
+      6.6999999999999975,
+      "01 / SAVE TARGET 1",
+      "Tap the target icon",
+      "Then choose a numbered destination."
+    ],
+    [
+      6.6999999999999975,
+      8.299999999999997,
+      "01 / SAVE TARGET 1",
+      "Choose target 1",
+      "Save this page and position as target 1."
+    ],
+    [
+      8.299999999999997,
+      10.0,
+      "01 / SAVE TARGET 1",
+      "Choose target 1",
+      "Save this page and position as target 1."
+    ],
+    [
+      10.0,
+      13.5,
+      "02 / SAVE TARGET 2",
+      "Add another destination",
+      "Long-press with the pen, then tap the target icon."
+    ],
+    [
+      13.5,
+      15.1,
+      "02 / SAVE TARGET 2",
+      "Choose target 2",
+      "Save a second place to open in split view."
+    ],
+    [
+      15.1,
+      16.4,
+      "02 / SAVE TARGET 2",
+      "Choose target 2",
+      "Save a second place to open in split view."
+    ],
+    [
+      16.4,
+      18.599999999999998,
+      "03 / OPEN TARGET 1",
+      "Swipe down with two fingers",
+      "This gesture opens target 1 in split view."
+    ],
+    [
+      18.599999999999998,
+      20.900000000000002,
+      "03 / OPEN TARGET 1",
+      "Swipe down with two fingers",
+      "Target 1 opens above your current page."
+    ],
+    [
+      20.900000000000002,
+      24.8,
+      "04 / ADJUST THE VIEW",
+      "Drag the divider to resize",
+      "Give either pane the space you need."
+    ],
+    [
+      24.8,
+      26.400000000000002,
+      "05 / SWITCH TO TARGET 2",
+      "Tap the numbered button 2",
+      "Switch the open split pane to target 2."
+    ],
+    [
+      26.400000000000002,
+      28.000000000000004,
+      "05 / SWITCH TO TARGET 2",
+      "Tap the numbered button 2",
+      "Switch the open split pane to target 2."
+    ],
+    [
+      28.000000000000004,
+      29.05,
+      "06 / OPEN TARGET 2 DIRECTLY",
+      "Close the split view",
+      "Tap the X to return to one full page."
+    ],
+    [
+      29.05,
+      31.25,
+      "06 / OPEN TARGET 2 DIRECTLY",
+      "Swipe down with three fingers",
+      "This gesture opens target 2 directly."
+    ],
+    [
+      31.25,
+      33.3,
+      "06 / OPEN TARGET 2 DIRECTLY",
+      "Swipe down with three fingers",
+      "Target 2 opens above your current page."
+    ],
+    [
+      33.3,
+      39.89999999999999,
+      "07 / CREATE A LINK FROM TEXT",
+      "Select text, then tap Link",
+      "Choose Another Page in PDF."
+    ],
+    [
+      39.89999999999999,
+      41.39999999999999,
+      "07 / CREATE A LINK FROM TEXT",
+      "Choose the destination page",
+      "Select page 3 to create the link."
+    ],
+    [
+      41.39999999999999,
+      43.39999999999999,
+      "07 / CREATE A LINK FROM TEXT",
+      "Choose the destination page",
+      "Select page 3 to create the link."
+    ],
+    [
+      43.39999999999999,
+      45.899999999999984,
+      "08 / FOLLOW THE LINK",
+      "Tap your new text link",
+      "Jump straight to the linked page."
+    ],
+    [
+      45.899999999999984,
+      48.19999999999998,
+      "08 / RETURN TO YOUR READING",
+      "Swipe right with two fingers",
+      "Go back to where you were before the jump."
+    ],
+    [
+      48.19999999999998,
+      50.69999999999998,
+      "KEEP YOUR PLACE",
+      "Your references, always close",
+      "Two fingers down: target 1. Three fingers down: target 2."
+    ]
+  ],
+  "touch_cues": [
+    {
+      "edited_time": 2.5500000000000007,
+      "source_time": 15.35,
+      "position": [
+        0.685,
+        0.064
+      ],
+      "kind": "hold"
+    },
+    {
+      "edited_time": 4.949999999999999,
+      "source_time": 17.65,
+      "position": [
+        0.813,
+        0.039
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 7.899999999999999,
+      "source_time": 19.6,
+      "position": [
+        0.525,
+        0.039
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 12.599999999999998,
+      "source_time": 29.8,
+      "position": [
+        0.59,
+        0.257
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 14.7,
+      "source_time": 31.9,
+      "position": [
+        0.1333,
+        0.257
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 25.999999999999993,
+      "source_time": 42.8,
+      "position": [
+        0.395,
+        0.297
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 28.25,
+      "source_time": 43.45,
+      "position": [
+        0.5,
+        0.32
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 34.39999999999999,
+      "source_time": 51.8,
+      "position": [
+        0.61,
+        0.334
+      ],
+      "kind": "hold"
+    },
+    {
+      "edited_time": 36.2,
+      "source_time": 53.6,
+      "position": [
+        0.46,
+        0.303
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 39.14999999999999,
+      "source_time": 56.55,
+      "position": [
+        0.74,
+        0.237
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 42.0,
+      "source_time": 59.6,
+      "position": [
+        0.615,
+        0.235
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_time": 44.09999999999999,
+      "source_time": 62.3,
+      "position": [
+        0.6,
+        0.334
+      ],
+      "kind": "tap"
+    },
+    {
+      "edited_start": 16.95,
+      "edited_end": 18.05,
+      "kind": "2-finger swipe down"
+    },
+    {
+      "edited_start": 29.6,
+      "edited_end": 30.700000000000003,
+      "kind": "3-finger swipe down"
+    },
+    {
+      "edited_start": 46.44999999999998,
+      "edited_end": 47.54999999999998,
+      "kind": "2-finger swipe right"
+    }
+  ],
+  "notes": "Original recording preserved. Illustrative touch cues. Silent edit. No app source changes."
+}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {{ super() }}
+  {% if page and (page.file.src_uri.startswith('pdf-reader/') or page.file.src_uri in ['contact.md', 'privacy-policy.md', 'terms-of-use.md']) %}
+    <link rel="stylesheet" href="{{ 'stylesheets/pdf-reader.css' | url }}">
+    <link rel="stylesheet" href="{{ 'stylesheets/principles.css' | url }}">
+    <link rel="stylesheet" href="{{ 'stylesheets/contact.css' | url }}">
+  {% else %}
+    <link rel="stylesheet" href="{{ 'stylesheets/site.css' | url }}">
+  {% endif %}
+{% endblock %}
