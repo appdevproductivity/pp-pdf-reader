@@ -43,10 +43,10 @@
 
   <div class="pp-notebook-hero__visual pp-notebook-hero__visual--capture">
     <figure class="pp-app-capture">
-      <a href="/assets/notebook/android-journal.png" aria-label="View the full P&P Notebook Android screenshot">
-        <img src="/assets/notebook/android-journal.png" width="1200" height="1600" alt="P&P Notebook on Android with Project Journal and Reading Notes tabs, showing handwriting-style sample notes on the default lined template">
+      <a href="/assets/notebook/field-equations.png" aria-label="View the full P&P Notebook handwritten notes screenshot">
+        <img src="/assets/notebook/field-equations.png" width="1488" height="2266" alt="Handwritten notes on a lined P&P Notebook page, with reminders to think and capture ideas and a boxed field equation">
       </a>
-      <figcaption>Inside P&amp;P Notebook · Android tablet</figcaption>
+      <figcaption>Inside P&amp;P Notebook · Handwritten notes</figcaption>
     </figure>
   </div>
 </section>
@@ -95,27 +95,23 @@
       <p>Your pages, ideas, and everyday workflow.</p>
     </div>
     <article class="pp-highlight-row">
-      <button class="pp-highlight-video" type="button" aria-label="Watch: The pen is always ready" aria-describedby="notes-pen-description" aria-haspopup="dialog" data-video="/assets/notebook/pen-always-ready.mp4" data-captions="/assets/notebook/pen-always-ready.vtt" data-title="The pen is always ready">
-        <img src="/assets/notebook/pen-always-ready.png" alt="" width="1200" height="1600">
-        <span class="pp-highlight-video__play" aria-hidden="true">▶</span>
-        <span class="pp-highlight-video__duration">0:35</span>
-      </button>
+      <div class="pp-video-placeholder" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4Z"/></svg>
+      </div>
       <div class="pp-highlight-row__copy">
         <h3>The pen is always ready</h3>
         <p id="notes-pen-description">Write straight on the page, long-press for pen tools, and scratch out ink to erase. With Auto-lasso enabled in Settings, circle content to select it.</p>
-        <p class="pp-video-footnote"><em>* Recorded in the Android app with sample content.</em></p>
+        <p class="pp-video-status">Video coming soon</p>
       </div>
     </article>
     <article class="pp-highlight-row">
-      <button class="pp-highlight-video" type="button" aria-label="Watch: Switch between notes and planning" aria-describedby="notes-switch-description" aria-haspopup="dialog" data-video="/assets/notebook/switch-notebook-calendar.mp4" data-captions="/assets/notebook/switch-notebook-calendar.vtt" data-title="Switch between notes and planning">
-        <img src="/assets/notebook/android-journal.png" alt="" width="1200" height="1600">
-        <span class="pp-highlight-video__play" aria-hidden="true">▶</span>
-        <span class="pp-highlight-video__duration">0:19</span>
-      </button>
+      <div class="pp-video-placeholder" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4Z"/></svg>
+      </div>
       <div class="pp-highlight-row__copy">
         <h3>Switch between notes and planning</h3>
         <p id="notes-switch-description">Use the notebook switcher to open the calendar, then return to your journal without losing your place.</p>
-        <p class="pp-video-footnote"><em>* Recorded in the Android app with sample content.</em></p>
+        <p class="pp-video-status">Video coming soon</p>
       </div>
     </article>
   </section>
@@ -126,30 +122,19 @@
       <p>A clearer view of the days and months ahead.</p>
     </div>
     <article class="pp-highlight-row">
-      <button class="pp-highlight-video" type="button" aria-label="Watch: Jump to a quarter" aria-describedby="agenda-quarter-description" aria-haspopup="dialog" data-video="/assets/notebook/calendar-quarters.mp4" data-captions="/assets/notebook/calendar-quarters.vtt" data-title="Jump to a quarter">
-        <img src="/assets/notebook/android-calendar.png" alt="" width="1200" height="1600">
-        <span class="pp-highlight-video__play" aria-hidden="true">▶</span>
-        <span class="pp-highlight-video__duration">0:10</span>
-      </button>
+      <div class="pp-video-placeholder" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4Z"/></svg>
+      </div>
       <div class="pp-highlight-row__copy">
         <h3>Jump to a quarter</h3>
         <p id="agenda-quarter-description">Move straight to the months you need with the Q1–Q4 shortcuts, keeping the calendar and space for notes together.</p>
-        <p class="pp-video-footnote"><em>* Recorded in the Android app with sample content.</em></p>
+        <p class="pp-video-status">Video coming soon</p>
       </div>
     </article>
   </section>
 </div>
 
 
-<dialog class="pp-video-dialog" aria-labelledby="pp-video-dialog-title">
-  <div class="pp-video-dialog__header">
-    <h2 id="pp-video-dialog-title">Feature video</h2>
-    <form method="dialog"><button class="pp-video-dialog__close" aria-label="Close video" type="submit">✕</button></form>
-  </div>
-  <video controls playsinline preload="metadata" aria-label="Feature demonstration">
-    <track kind="captions" srclang="en" label="English" default>
-  </video>
-</dialog>
 
 <section class="pp-notebook-footer">
   <div>
