@@ -99,11 +99,11 @@
       <div class="pp-app-card__body">
         <p class="pp-kicker">Collect &amp; cite</p>
         <h3>P&amp;P References</h3>
-        <p class="pp-app-card__description">A standalone reference manager for Org mode and any editor that supports BibLaTeX. Your references stay in plain-text .bib files. No proprietary format.</p>
+        <p class="pp-app-card__description">Sync your PDFs and .bib files through your own Dropbox account. P&amp;P References charges no sync fees and sets no storage limits.</p>
         <ul class="pp-feature-list">
           <li>Add references directly to your .bib file from Chrome</li>
           <li>Filter references by tag and reading status</li>
-          <li>Open PDFs and Org notes from an entry</li>
+          <li>Link each PDF to its citation and open it from your library</li>
         </ul>
         <div class="pp-platforms" aria-label="Platforms and development status"><span>iOS</span><span>Android</span><span>Emacs</span><span>Chrome extension</span></div>
         <div class="pp-card-actions pp-app-card__actions">

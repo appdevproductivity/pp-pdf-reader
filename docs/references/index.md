@@ -1,14 +1,14 @@
 ---
 title: P&P References
-description: A standalone reference manager for Org mode and any editor that supports BibLaTeX. Your references stay in plain-text .bib files. No proprietary format.
+description: Sync your PDFs and .bib files through your own Dropbox account. P&P References charges no sync fees and sets no storage limits.
 ---
 
 <section class="pp-notebook-closing">
   <img src="/assets/references-icon.png" alt="">
   <div>
     <p class="pp-kicker">P&amp;P References · In development</p>
-    <h1>Your bibliography stays in your .bib file.</h1>
-    <p>P&amp;P References is a standalone app. Manage your entire library in the app, then write in Org mode or any editor that supports BibLaTeX. Every citation stays in your plain-text <strong>.bib file</strong>. No proprietary format or export step.</p>
+    <h1>Keep your PDFs and bibliography in sync.</h1>
+    <p>Link each PDF to its citation and sync your PDFs and plain-text <strong>.bib files</strong> across devices through Dropbox. <strong>P&amp;P References charges no sync fees and sets no storage limits.</strong> Your storage space depends on your Dropbox plan.</p>
     <div class="pp-platforms" aria-label="Platforms and development status"><span>iOS</span><span>Android</span><span>Emacs</span><span>Chrome extension</span></div>
     <nav class="pp-notebook-quicklinks" aria-label="Explore P&amp;P References">
       <a href="#example"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M10 9v11"/></svg><span>Try an example</span></a>
@@ -51,8 +51,8 @@ description: A standalone reference manager for Org mode and any editor that sup
     <li>Save references straight to your .bib file with the Chrome extension</li>
     <li>Browse nested tags and search as you type</li>
     <li>Track reading status, priorities, and dates</li>
-    <li>Open attached PDFs and Org notes</li>
-    <li>Use the same Dropbox library on mobile and in Emacs</li>
+    <li>Open linked PDFs and reading notes</li>
+    <li>Use your .bib file in any editor that supports BibLaTeX</li>
   </ul>
 </section>
 
