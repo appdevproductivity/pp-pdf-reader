@@ -4,7 +4,7 @@
       <p class="pp-kicker">Our apps</p>
       <h1>Made for deep work. Across platforms. Across devices.</h1>
     </div>
-    <p>From reading and annotation to handwritten notes and planning, P&amp;P PDF Reader and P&amp;P Notebook are designed for a natural, distraction-free workflow. Both apps work across platforms, with content that syncs across your devices—including iOS, Android, and e-ink devices.<sup><a href="#eink-support" aria-label="E-ink device support footnote">*</a></sup> Read, annotate, and write on the screen that suits the moment, keeping your documents and notes in sync as you move between devices.</p>
+    <p>Read and annotate papers in P&amp;P PDF Reader and sketch ideas in P&amp;P Notebook. Both apps sync across devices, including iOS, Android, and e-ink tablets.<sup><a href="#eink-support" aria-label="E-ink device support footnote">*</a></sup> P&amp;P Agenda is ready for iOS. Take your Org mode agenda with you, and explore P&amp;P References, our upcoming app for managing research papers.</p>
   </div>
 
   <div class="pp-app-grid">
@@ -69,8 +69,50 @@
         </div>
       </div>
     </article>
+
+    <article class="pp-app-card pp-app-card--agenda">
+      <div class="pp-app-card__visual">
+        <img src="/assets/agenda-icon.png" alt="P&amp;P Agenda app icon" loading="lazy">
+        <span class="pp-status-badge">Ready for iOS</span>
+      </div>
+      <div class="pp-app-card__body">
+        <p class="pp-kicker">Plan &amp; schedule</p>
+        <h3>P&amp;P Agenda</h3>
+        <p class="pp-app-card__description">A full-featured Org mode agenda for iPhone and iPad. Bring your favorite Emacs views and capture templates with you.</p>
+        <ul class="pp-feature-list">
+          <li>Custom agenda views from your .emacs.el file</li>
+          <li>Quick Capture with your org-capture templates</li>
+          <li>Edit your Org files directly as plain text</li>
+        </ul>
+        <div class="pp-platforms" aria-label="Platforms and development status"><span>iOS · Ready</span><span>Android · In development</span></div>
+        <div class="pp-card-actions pp-app-card__actions">
+          <a class="md-button md-button--primary" href="/agenda/">Explore P&amp;P Agenda</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pp-app-card pp-app-card--references">
+      <div class="pp-app-card__visual">
+        <img src="/assets/references-icon.png" alt="P&amp;P References app icon" loading="lazy">
+        <span class="pp-status-badge">In development</span>
+      </div>
+      <div class="pp-app-card__body">
+        <p class="pp-kicker">Collect &amp; cite</p>
+        <h3>P&amp;P References</h3>
+        <p class="pp-app-card__description">All your references stay in plain-text .bib files you can read and edit in any text editor. No proprietary format.</p>
+        <ul class="pp-feature-list">
+          <li>Add references directly to your .bib file from Chrome</li>
+          <li>Filter references by tag and reading status</li>
+          <li>Open PDFs and Org notes from an entry</li>
+        </ul>
+        <div class="pp-platforms" aria-label="Platforms and development status"><span>iOS</span><span>Android</span><span>Emacs</span><span>Chrome extension</span></div>
+        <div class="pp-card-actions pp-app-card__actions">
+          <a class="md-button md-button--primary" href="/references/">Explore P&amp;P References</a>
+        </div>
+      </div>
+    </article>
   </div>
-  <p id="eink-support" class="pp-apps-footnote">*Both apps work on regular tablets and e-ink devices. Check the list of tested e-ink devices <a href="/eink-devices/">here</a>.</p>
+  <p id="eink-support" class="pp-apps-footnote">*P&amp;P PDF Reader and P&amp;P Notebook work on regular tablets and e-ink devices. Check the list of tested e-ink devices <a href="/eink-devices/">here</a>.</p>
 </section>
 
 <section class="pp-principles-section">

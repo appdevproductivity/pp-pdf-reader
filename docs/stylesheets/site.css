@@ -326,6 +326,16 @@ body {
     linear-gradient(145deg, #f1f3f5, var(--pp-blue));
 }
 
+.pp-app-card--agenda .pp-app-card__visual {
+  background: radial-gradient(circle at 72% 25%, #f8dcc6, transparent 36%),
+    linear-gradient(145deg, var(--pp-paper), #f9eae1);
+}
+
+.pp-app-card--references .pp-app-card__visual {
+  background: radial-gradient(circle at 72% 25%, #d3e4d4, transparent 36%),
+    linear-gradient(145deg, var(--pp-sage), var(--pp-paper));
+}
+
 .pp-app-card__visual img {
   display: block;
   width: clamp(9rem, 21vw, 13.5rem);
@@ -1233,6 +1243,16 @@ body {
   margin-bottom: 0;
 }
 
+.pp-notebook-closing h1 {
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+@media (max-width: 34em) {
+  .pp-notebook-closing .pp-notebook-quicklinks { grid-template-columns: 1fr; }
+  .pp-notebook-closing .pp-notebook-quicklinks a { flex-direction: row; min-height: 2.75rem; }
+}
+
 .pp-notebook-closing h2 {
   margin: 0;
 }
@@ -1956,7 +1976,12 @@ body {
     min-height: 0;
   }
 
+  .pp-notebook-closing .pp-platforms {
+    justify-content: center;
+  }
+
   .pp-notebook-closing {
+    padding-inline: 1rem;
     text-align: center;
   }
 
@@ -2687,11 +2712,6 @@ body:has(.pp-video-dialog[open]) { overflow: hidden; }
 a.md-header__title { color: inherit; text-decoration: none; }
 a.md-header__title:focus-visible { outline: 2px solid var(--pp-red); outline-offset: -2px; }
 .md-header .md-logo img { border-radius: 22%; }
-.pp-header-apps { display: flex; align-items: center; gap: 0.45rem; padding: 0 0.4rem; flex-shrink: 0; }
-.pp-header-apps a { display: block; padding: 0.2rem; border-radius: 8px; }
-.pp-header-apps img { display: block; width: 1.6rem; height: 1.6rem; border-radius: 22%; }
-.pp-header-apps a:hover { background: rgba(28, 32, 41, 0.06); }
-.pp-header-apps a:focus-visible { outline: 2px solid var(--pp-red); outline-offset: 1px; }
 
 .pp-notebook-footer {
   display: grid; grid-template-columns: 1fr 1.1fr;
@@ -2729,4 +2749,64 @@ a.md-header__title:focus-visible { outline: 2px solid var(--pp-red); outline-off
 .md-main__inner > .md-content { width: 100%; max-width: none; }
 [dir] .md-main .md-main__inner > .md-content > .md-content__inner {
   margin: 0; padding-inline: clamp(1rem, 2vw, 1.5rem);
+}
+
+/* Interactive file examples on the Agenda and References pages. */
+.pp-example {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(2rem, 6vw, 5rem) 0;
+  border-bottom: 1px solid var(--pp-border);
+}
+.pp-example h2 { margin: 0; }
+.pp-example p:last-child { margin: 1rem 0 0; line-height: 1.75; color: #454c59; }
+.pp-example__card {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--pp-border);
+  border-radius: 16px;
+  padding: clamp(0.8rem, 3vw, 1.6rem);
+  background: linear-gradient(145deg, #fff, #f5f7fb);
+  box-shadow: var(--pp-shadow);
+  font-size: 0.83rem;
+}
+.pp-example__card legend { padding: 0 0.45rem; font-size: 0.72rem; color: var(--pp-muted); }
+.pp-example__card label { position: relative; display: inline-block; cursor: pointer; }
+.pp-example__card input { position: absolute; opacity: 0; }
+.pp-example__card label span {
+  display: block;
+  padding: 0.45rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.pp-example__card input:checked + span { background: var(--pp-ink); color: white; }
+.pp-example__card input:focus-visible + span { outline: 2px solid var(--pp-red); outline-offset: 2px; }
+.pp-example__preview strong { display: block; margin: 1rem 0 0.4rem; font-size: 0.96rem; }
+.pp-example__preview div {
+  display: grid;
+  grid-template-columns: 4.5em 1fr;
+  gap: 0.65rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--pp-border);
+  overflow-wrap: anywhere;
+}
+.pp-example__preview b { color: var(--pp-red-dark); }
+.pp-example__preview time { font-variant-numeric: tabular-nums; color: var(--pp-muted); }
+.md-typeset .pp-example__source {
+  padding: 1rem;
+  margin: 1rem 0 0;
+  background: var(--pp-ink);
+  color: #fff;
+  border-radius: 10px;
+  font: clamp(0.63rem, 1.3vw, 0.76rem)/1.75 var(--md-code-font-family);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.pp-example__card:has([value="preview"]:checked) .pp-example__source,
+.pp-example__card:has([value="source"]:checked) .pp-example__preview { display: none; }
+@media (max-width: 48em) {
+  .pp-example { grid-template-columns: minmax(0, 1fr); }
 }

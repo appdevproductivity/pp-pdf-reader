@@ -1,12 +1,14 @@
 <section class="pp-page-header">
-  <div class="pp-policy-icons" aria-label="P&amp;P PDF Reader and P&amp;P Notebook">
+  <div class="pp-policy-icons" aria-label="P&amp;P apps">
     <img src="/pdf-reader/app-icon/Icon-120.png" alt="P&amp;P PDF Reader app icon">
     <img src="/assets/notebook-icon.png" alt="P&amp;P Notebook app icon">
+    <img src="/assets/agenda-icon.png" alt="P&amp;P Agenda app icon">
+    <img src="/assets/references-icon.png" alt="P&amp;P References app icon">
   </div>
   <div>
     <p class="pp-kicker">P&amp;P Apps · Contact Us</p>
     <h1>Send feedback, report a bug, or suggest a feature.</h1>
-    <p>Contact support for P&amp;P PDF Reader or P&amp;P Notebook.</p>
+    <p>Choose the app you need help with below.</p>
   </div>
 </section>
 
@@ -18,7 +20,9 @@
     <select id="contact-app" name="app" required>
       <option value="P&amp;P PDF Reader">P&amp;P PDF Reader</option>
       <option value="P&amp;P Notebook">P&amp;P Notebook</option>
-      <option value="Both apps">Both apps</option>
+      <option value="P&amp;P Agenda">P&amp;P Agenda</option>
+      <option value="P&amp;P References">P&amp;P References</option>
+      <option value="Multiple apps">Multiple apps</option>
     </select>
 
     <label for="contact-email">Your email</label>

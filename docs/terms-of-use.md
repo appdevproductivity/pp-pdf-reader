@@ -1,35 +1,37 @@
 <section class="pp-page-header">
-  <div class="pp-policy-icons" aria-label="P&amp;P PDF Reader and P&amp;P Notebook">
+  <div class="pp-policy-icons" aria-label="P&amp;P apps">
     <img src="/pdf-reader/app-icon/Icon-120.png" alt="P&amp;P PDF Reader app icon">
     <img src="/assets/notebook-icon.png" alt="P&amp;P Notebook app icon">
+    <img src="/assets/agenda-icon.png" alt="P&amp;P Agenda app icon">
+    <img src="/assets/references-icon.png" alt="P&amp;P References app icon">
   </div>
   <div>
     <p class="pp-kicker">P&amp;P Apps · Terms of Use</p>
-    <h1>Terms for using P&amp;P PDF Reader, P&amp;P Notebook, and our websites.</h1>
+    <h1>Terms for using P&amp;P apps and websites.</h1>
   </div>
 </section>
 
 <section class="pp-legal-page">
 
-  <p class="pp-legal-updated">Last updated: October 20, 2026</p>
+  <p class="pp-legal-updated">Last updated: December 16, 2026</p>
 
   <p>
-    These Terms of Use apply to both P&amp;P PDF Reader and P&amp;P Notebook (the “apps”), and our websites. By using either app or our websites, you agree to these terms.
+    These Terms of Use apply to P&amp;P PDF Reader, P&amp;P Notebook, P&amp;P Agenda, and P&amp;P References (the “apps”), and our websites. By using any of the apps or our websites, you agree to these terms.
   </p>
 
   <h2>Use of the Apps</h2>
   <p>
-    P&amp;P PDF Reader is provided for reading, organizing, and annotating PDF documents. P&amp;P Notebook is provided for handwritten notes, organization, and planning. You are responsible for using the app lawfully and for ensuring that you have the rights needed to access, copy, edit, annotate, sync, or share any documents you use with the app.
+    P&amp;P PDF Reader is provided for reading, organizing, and annotating PDF documents. P&amp;P Notebook is provided for handwritten notes, organization, and planning. P&amp;P Agenda helps you manage Org files, tasks, and calendar events. P&amp;P References helps you capture and organize citations, attachments, and research notes. You are responsible for using each app lawfully and for ensuring that you have the rights needed to access, copy, edit, annotate, sync, or share any documents you use with the app.
   </p>
 
   <h2>Your Content</h2>
   <p>
-    You retain ownership of your documents, annotations, notes, highlights, and other content. The app does not transfer ownership of your content to us.
+    You retain ownership of your documents, annotations, notes, highlights, tasks, bibliographies, and other content. The app does not transfer ownership of your content to us.
   </p>
 
   <h2>Storage and Backups</h2>
   <p>
-    You are responsible for maintaining your own backups of important documents, notebooks, notes, and annotations. If you store or sync files through a third-party service, that service is governed by its own terms and privacy policy.
+    You are responsible for maintaining your own backups of important documents, notebooks, notes, annotations, Org files, bibliographies, metadata, and attachments. If you store or sync files through a third-party service, that service is governed by its own terms and privacy policy.
   </p>
 
   <h2>Acceptable Use</h2>

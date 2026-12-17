@@ -1,5 +1,5 @@
 site_name: P&P Apps
-site_description: Apps for focused reading, annotation, handwritten notes, and planning across your devices.
+site_description: Apps for focused reading, annotation, handwritten notes, planning, and reference management across your devices.
 site_url: https://pp-pdf-reader.com/
 
 theme:
@@ -42,6 +42,12 @@ nav:
   - P&P Notebook:
       - Overview: notebook/index.md
       - Guide: notebook/guide.md
+  - P&P Agenda:
+      - Overview: agenda/index.md
+      - Guide: agenda/guide.md
+  - P&P References:
+      - Overview: references/index.md
+      - Guide: references/guide.md
   - Tested e-ink devices: eink-devices.md
   - Contact Us: contact.md
   - Privacy Policy: privacy-policy.md
@@ -50,4 +56,7 @@ nav:
 extra_javascript:
   - javascripts/highlight-videos.js
 
-copyright: P&amp;P Apps
+copyright: >-
+  P&amp;P Apps · <a href="/contact/">Contact Us</a> ·
+  <a href="/privacy-policy/">Privacy Policy</a> ·
+  <a href="/terms-of-use/">Terms of Use</a>

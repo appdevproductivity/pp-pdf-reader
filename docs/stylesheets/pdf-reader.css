@@ -1675,11 +1675,6 @@
 }
 
 /* App switcher shared with the Notebook website. */
-.pp-header-apps { display: flex; align-items: center; gap: 0.45rem; padding: 0 0.4rem; flex-shrink: 0; }
-.pp-header-apps a { display: block; padding: 0.2rem; border-radius: 8px; }
-.pp-header-apps img { display: block; width: 1.6rem; height: 1.6rem; border-radius: 22%; }
-.pp-header-apps a:hover { background: rgba(28, 32, 41, 0.06); }
-.pp-header-apps a:focus-visible { outline: 2px solid var(--pp-red); outline-offset: 1px; }
 
 a.md-header__title { color: inherit; text-decoration: none; }
 a.md-header__title:focus-visible { outline: 2px solid var(--pp-red); outline-offset: -2px; }

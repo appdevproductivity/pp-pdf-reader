@@ -1,6 +1,6 @@
 # P&P Apps website
 
-One MkDocs project for **https://pp-pdf-reader.com/**. The domain stays the same; the home page introduces both apps.
+One MkDocs project for **https://pp-pdf-reader.com/**. The domain stays the same; the home page introduces all four apps.
 
 ## Structure
 
@@ -12,10 +12,12 @@ website/
     index.md                 # Shared P&P Apps home page
     pdf-reader/              # Reader overview, guides, screenshots, and published video assets
     notebook/                # Notebook overview and guide
+    agenda/                  # Agenda overview and guide
+    references/              # References overview and guide
     assets/                  # Shared icons and Notebook media
     contact.md               # Shared support form
-    privacy-policy.md        # Policy for both apps
-    terms-of-use.md           # Terms for both apps
+    privacy-policy.md        # Policy for all four apps
+    terms-of-use.md           # Terms for all four apps
     CNAME                    # pp-pdf-reader.com
     stylesheets/             # Separate styles preserve each existing app layout
     javascripts/             # Shared video player
@@ -35,10 +37,11 @@ The old `master/` and `P&P PDF Reader (ios)/` projects have been merged here. Th
 - `/`: shared P&P Apps landing page.
 - `/pdf-reader/`: PDF Reader overview; guides live below this route.
 - `/notebook/`: Notebook overview; `/notebook/guide/` is its guide.
+- `/agenda/` and `/references/`: overviews with guides under each route.
 - `/contact/`, `/privacy-policy/`, `/terms-of-use/`: shared pages.
 - `/eink-devices/`: tested e-ink devices.
 
-Old Reader routes such as `/learn-how-to-use/` and `/01-PDF-view/` redirect to their new `/pdf-reader/` locations while preserving fragments. `/notebook-guide/` and `/notebook-highlights/` also redirect. The root URL now shows both apps.
+Old Reader routes such as `/learn-how-to-use/` and `/01-PDF-view/` redirect to their new `/pdf-reader/` locations while preserving fragments. `/notebook-guide/` and `/notebook-highlights/` also redirect. The root URL now shows all four apps.
 
 ## Local development
 
