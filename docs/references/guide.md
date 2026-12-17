@@ -8,6 +8,10 @@ title: P&P References guide
   <p>Your bibliography stays in plain-text BibLaTeX. You can open and edit the same .bib file in Emacs or any text editor, with no proprietary format or export step.</p>
 </header>
 
+## Use References on its own or with your editor
+
+You can collect papers, organize your library, and read PDFs entirely in P&P References. When you’re ready to write, choose the same `.bib` file as your bibliography in Org mode or any editor that supports BibLaTeX. New entries are already in that file.
+
 ## Connect your library
 
 Sign in to Dropbox and choose the locations of your bibliography, metadata, PDFs, and notes. The bibliography holds the citation details. The metadata folder holds tags, priorities, and reading status.

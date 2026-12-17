@@ -1,6 +1,6 @@
 ---
 title: P&P References
-description: All your references stay in plain-text .bib files you can read and edit in any text editor. No proprietary format.
+description: A standalone reference manager for Org mode and any editor that supports BibLaTeX. Your references stay in plain-text .bib files. No proprietary format.
 ---
 
 <section class="pp-notebook-closing">
@@ -8,7 +8,7 @@ description: All your references stay in plain-text .bib files you can read and 
   <div>
     <p class="pp-kicker">P&amp;P References · In development</p>
     <h1>Your bibliography stays in your .bib file.</h1>
-    <p>P&amp;P References keeps every citation in plain-text BibLaTeX. Use the Chrome extension to add references directly to your <strong>.bib file</strong>, then open it in any text editor. No proprietary format or export step.</p>
+    <p>P&amp;P References is a standalone app. Manage your entire library in the app, then write in Org mode or any editor that supports BibLaTeX. Every citation stays in your plain-text <strong>.bib file</strong>. No proprietary format or export step.</p>
     <div class="pp-platforms" aria-label="Platforms and development status"><span>iOS</span><span>Android</span><span>Emacs</span><span>Chrome extension</span></div>
     <nav class="pp-notebook-quicklinks" aria-label="Explore P&amp;P References">
       <a href="#example"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M10 9v11"/></svg><span>Try an example</span></a>
